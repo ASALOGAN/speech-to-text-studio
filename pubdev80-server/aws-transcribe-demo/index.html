@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Transcribe Demo</title>
+
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>AWS Transcribe Demo</h1>
+            <p class="subtitle">
+                Real-time Speech-to-Text Streaming
+            </p>
+        </header>
+
+        <div class="toolbar">
+            <button id="startBtn">
+                Start Recording
+            </button>
+
+            <button id="stopBtn" disabled>
+                Stop Recording
+            </button>
+        </div>
+       
+
+        <div class="panel">
+            <div class="panel-title">
+                Status
+            </div>
+
+            <div id="status" class="status-idle">
+                <span class="status-dot"></span>
+                <span id="statusText">Idle</span>
+            </div>
+        </div>
+
+        <div class="panel transcript-panel">
+            <div class="panel-title">
+                Live Transcript
+            </div>
+
+            <div id="transcript" class="placeholder">
+                Waiting for recording...
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+</html>
